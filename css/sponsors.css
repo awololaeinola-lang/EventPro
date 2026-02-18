@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6fa;
+  color: #333;
+}
+
+/* HERO */
+.sponsor-hero {
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.sponsor-hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+/* SPONSOR GRID */
+.sponsor-grid-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.sponsor-grid-section h2 {
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.sponsor-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.sponsor-card:hover {
+  transform: scale(1.05);
+}
+
+.sponsor-card img {
+  max-width: 100%;
+  height: 80px;
+  object-fit: contain;
+}
+
+/* PACKAGES */
+.packages {
+  padding: 60px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+.packages h2 {
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+
+.package-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.package {
+  background: #f9fafc;
+  padding: 30px;
+  width: 280px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.package:hover {
+  transform: translateY(-8px);
+}
+
+.featured {
+  border: 2px solid #007bff;
+}
+
+.package h3 {
+  margin-bottom: 15px;
+}
+
+.package p {
+  margin: 8px 0;
+}
+
+/* CTA BUTTON */
+.cta-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cta-btn:hover {
+  background: #0056b3;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .package-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sponsor-hero h1 {
+    font-size: 28px;
+  }
+}

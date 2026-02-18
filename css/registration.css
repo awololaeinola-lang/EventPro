@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.registration-hero {
+  background: url('../images/regi-hero.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.countdown div {
+  background: rgba(0,0,0,0.6);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.event-info {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ticket-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.tickets {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.ticket {
+  border: 1px solid #ddd;
+  padding: 30px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.ticket:hover {
+  transform: translateY(-10px);
+}
+
+.featured {
+  border: 2px solid #00c3ff;
+}
+
+.price {
+  font-size: 28px;
+  margin: 15px 0;
+  color: #00c3ff;
+}
+
+.form-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.btn {
+  background: #00c3ff;
+  color: white;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.testimonials, .faq {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .tickets {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .event-info {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .countdown {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+

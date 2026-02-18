@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration | EventPro 2026</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/registration.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Event<span>Pro</span> 2026</div>
+  <div class="menu-toggle" id="menu-toggle">☰</div>
+  <!-- Menu toggle button -->
+  <button class="menu-btn" id="menuBtn">☰</button>
+  <nav id="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="speakers.html">Speakers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="registration.html" class="active">Register</a>
+    <a href="blog.html">Blog</a>
+    <a href="sponsors.html">Sponsors</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="registration-hero">
+  <h1>Register for EventPro 2026</h1>
+  <p>Join 2,000+ innovators shaping the future of technology.</p>
+
+  <!-- Countdown -->
+  <div class="countdown">
+    <div><span id="days">00</span><p>Days</p></div>
+    <div><span id="hours">00</span><p>Hours</p></div>
+    <div><span id="minutes">00</span><p>Minutes</p></div>
+    <div><span id="seconds">00</span><p>Seconds</p></div>
+  </div>
+</section>
+
+<!-- EVENT INFO -->
+<section class="event-info">
+  <div class="info-box">
+    <h3>Date</h3>
+    <p>March 15, 2026</p>
+  </div>
+
+  <div class="info-box">
+    <h3>Location</h3>
+    <p>Silicon Valley Conference Center</p>
+  </div>
+
+  <div class="info-box">
+    <h3>Attendees</h3>
+    <p>2,000+ Tech Professionals</p>
+  </div>
+</section>
+
+<!-- TICKETS -->
+<section class="ticket-section">
+  <h2>Choose Your Ticket</h2>
+
+  <div class="tickets">
+    <div class="ticket">
+      <h3>Standard</h3>
+      <p class="price">$49</p>
+      <ul>
+        <li>Access to all talks</li>
+        <li>Networking session</li>
+        <li>Conference materials</li>
+      </ul>
+    </div>
+
+    <div class="ticket featured">
+      <h3>Premium</h3>
+      <p class="price">$99</p>
+      <ul>
+        <li>Everything in Standard</li>
+        <li>VIP Seating</li>
+        <li>Exclusive After Party</li>
+      </ul>
+    </div>
+
+    <div class="ticket">
+      <h3>Student</h3>
+      <p class="price">$29</p>
+      <ul>
+        <li>Access to all talks</li>
+        <li>Networking session</li>
+        <li>Student ID required</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+  <h2>Complete Your Registration</h2>
+
+  <form id="registrationForm" action="https://formspree.io/f/mlgwnoar" method="POST">
+  <input type="text" name="name" placeholder="Full Name" required>
+  <input type="email" name="email" placeholder="Email Address" required>
+  
+  <select name="ticket" required>
+    <option value="">Select Ticket Type</option>
+    <option>Standard</option>
+    <option>Premium</option>
+    <option>Student</option>
+  </select>
+  
+  <textarea name="requests" placeholder="Any Special Requests?" rows="4"></textarea>
+  
+  <button type="submit" class="btn">Register Now</button>
+</form>
+
+
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonials">
+  <h2>What People Say</h2>
+  <div class="testimonial">
+    <p>"One of the best tech conferences I’ve attended!"</p>
+    <h4>- Sarah Johnson</h4>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <h4>Can I get a refund?</h4>
+    <p>Yes, up to 14 days before the event.</p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Will sessions be recorded?</h4>
+    <p>Yes, recordings will be sent after the event.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 EventPro. All rights reserved.</p>
+</footer>
+
+<script src="js/registration.js"></script>
+</body>
+</html>
